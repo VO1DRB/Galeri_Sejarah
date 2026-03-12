@@ -60,7 +60,7 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Kizaru Author',
                 'email' => 'kizaruauthor@gmail.com',
-                'password' => bcrypt('password'),
+                'password' => bcrypt('password'),   
                 'role' => 'author'
             ],
             [
